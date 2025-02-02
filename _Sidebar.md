@@ -6,3 +6,5 @@ If you want to issue your own tokens
 - [Sign tokens (JWS)](https://github.com/a-novel-kit/jwt/wiki/Sign-tokens-(JWS))
 - [Encrypt tokens (JWE)](https://github.com/a-novel-kit/jwt/wiki/Encrypt-tokens-(JWE))
   - [Key Sharing](https://github.com/a-novel-kit/jwt/wiki/Key-Sharing-(JWE))
+    - [Direct Key Encryption](https://github.com/a-novel-kit/jwt/wiki/Direct-Key-Encryption-(JWE))
+    - [Key Wrapping](https://github.com/a-novel-kit/jwt/wiki/Key-Wrapping-(JWE))
