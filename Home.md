@@ -25,3 +25,8 @@ As everything, those choices came with tradeoffs:
 - Some newer algorithms, especially those not yet integrated in the Go crypto framework, might temporarily lack.
 - The default plugins follow the RFC specifications very strictly, some lose interpretations might not work out
   of the box.
+
+<hr />
+
+There are 2 ways to interact with JSON Web Tokens: you are either a **Producer** or a **Recipient** of the data being
+transmitted. This library provides tools for both use-cases.
