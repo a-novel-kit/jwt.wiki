@@ -42,9 +42,18 @@ func main() {
 	// Use any of the key management plugins to handle the CEK.
 	var cekManager jwe.CEKManager
 
-	a128GCMEncrypter := jwe.NewAESGCMEncryption(&jwe.AESGCMEncryptionConfig{CEKManager: cekManager}, jwe.A128GCM)
-	a192GCMEncrypter := jwe.NewAESGCMEncryption(&jwe.AESGCMEncryptionConfig{CEKManager: cekManager}, jwe.A192GCM)
-	a256GCMEncrypter := jwe.NewAESGCMEncryption(&jwe.AESGCMEncryptionConfig{CEKManager: cekManager}, jwe.A256GCM)
+	a128GCMEncrypter := jwe.NewAESGCMEncryption(
+		&jwe.AESGCMEncryptionConfig{CEKManager: cekManager},
+		jwe.A128GCM,
+	)
+	a192GCMEncrypter := jwe.NewAESGCMEncryption(
+		&jwe.AESGCMEncryptionConfig{CEKManager: cekManager}, 
+		jwe.A192GCM,
+	)
+	a256GCMEncrypter := jwe.NewAESGCMEncryption(
+		&jwe.AESGCMEncryptionConfig{CEKManager: cekManager}, 
+		jwe.A256GCM,
+	)
 }
 ```
 
@@ -62,8 +71,17 @@ func main() {
 	// Use any of the key management plugins to handle the CEK.
 	var cekManager jwe.CEKManager
 
-	a128CBCEncrypter := jwe.NewAESCBCEncryption(&jwe.AESCBCEncryptionConfig{CEKManager: cekManager}, jwe.A128CBCHS256)
-	a192CBCEncrypter := jwe.NewAESCBCEncryption(&jwe.AESCBCEncryptionConfig{CEKManager: cekManager}, jwe.A192CBCHS384)
-	a256CBCEncrypter := jwe.NewAESCBCEncryption(&jwe.AESCBCEncryptionConfig{CEKManager: cekManager}, jwe.A256CBCHS512)
+	a128CBCEncrypter := jwe.NewAESCBCEncryption(
+		&jwe.AESCBCEncryptionConfig{CEKManager: cekManager}, 
+		jwe.A128CBCHS256,
+	)
+	a192CBCEncrypter := jwe.NewAESCBCEncryption(
+		&jwe.AESCBCEncryptionConfig{CEKManager: cekManager}, 
+		jwe.A192CBCHS384,
+	)
+	a256CBCEncrypter := jwe.NewAESCBCEncryption(
+		&jwe.AESCBCEncryptionConfig{CEKManager: cekManager}, 
+		jwe.A256CBCHS512,
+	)
 }
 ```
