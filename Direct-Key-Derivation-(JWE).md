@@ -34,7 +34,7 @@ func main() {
 		jwek.ECDHESA128CBC,
 	)
 
-	encryptionConfig := &jwe.AESGCMEncryptionConfig{
+	encryptionConfig := &jwe.AESCBCEncryptionConfig{
 		CEKManager: ecdhA128CBCManager,
 	}
 }
