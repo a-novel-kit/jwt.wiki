@@ -6,3 +6,4 @@ Key sharing plugins can be freely mixed with encryption plugins, as most of them
 
 Available algorithms:
 - [Direct Key Encryption](https://github.com/a-novel-kit/jwt/wiki/Direct-Key-Encryption-(JWE))
+- [Key Wrapping](https://github.com/a-novel-kit/jwt/wiki/Key-Wrapping-(JWE))
