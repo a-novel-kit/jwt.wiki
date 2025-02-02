@@ -60,3 +60,4 @@ Available algorithms:
 - [HMAC](https://github.com/a-novel-kit/jwt/wiki/Sign-Token--(JWS)-%E2%80%90-HMAC)
 - [RSASSA PKCS1-v1_5](https://github.com/a-novel-kit/jwt/wiki/Sign-token-using-Digital-Signature-with-RSASSA%E2%80%90PKCS1%E2%80%90v1_5)
 - [ECDSA](https://github.com/a-novel-kit/jwt/wiki/Sign-token-using-Digital-Signature-with-ECDSA)
+- [RSASSA-PSS](https://github.com/a-novel-kit/jwt/wiki/Sign-token-using-Digital-Signature-with-RSASSA%E2%80%90PSS)
