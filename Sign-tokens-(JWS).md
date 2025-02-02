@@ -61,3 +61,4 @@ Available algorithms:
 - [RSASSA PKCS1-v1_5](https://github.com/a-novel-kit/jwt/wiki/Sign-token-using-Digital-Signature-with-RSASSA%E2%80%90PKCS1%E2%80%90v1_5)
 - [ECDSA](https://github.com/a-novel-kit/jwt/wiki/Sign-token-using-Digital-Signature-with-ECDSA)
 - [RSASSA-PSS](https://github.com/a-novel-kit/jwt/wiki/Sign-token-using-Digital-Signature-with-RSASSA%E2%80%90PSS)
+- [Edwards‐Curve Digital Signature Algorithm (EdDSA)](https://github.com/a-novel-kit/jwt/wiki/Sign-token-using-Edwards%E2%80%90Curve-Digital-Signature-Algorithm-(EdDSA))
