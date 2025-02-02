@@ -1,5 +1,3 @@
-# Sign token using Digital Signature with RSASSA-PKCS1-v1_5
-
 [JWT Doc](https://datatracker.ietf.org/doc/html/rfc7518#section-3.3) \
 [Algorithm specification](https://datatracker.ietf.org/doc/html/rfc3447)
 
