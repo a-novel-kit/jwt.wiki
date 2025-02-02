@@ -55,3 +55,6 @@ func main() {
 	fmt.Println(token.String())
 }
 ```
+
+Available algorithms:
+- [HMAC](https://github.com/a-novel-kit/jwt/wiki/Sign-Token--(JWS)-%E2%80%90-HMAC)
