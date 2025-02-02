@@ -31,7 +31,7 @@ func main() {
 }
 ```
 
-# AES CBC
+# AES GCM
 
 ```go
 package main
@@ -60,7 +60,7 @@ func main() {
 }
 ```
 
-# AES GCM
+# AES CBC
 
 ```go
 package main
