@@ -8,3 +8,4 @@ Available algorithms:
 - [Direct Key Encryption](https://github.com/a-novel-kit/jwt/wiki/Direct-Key-Encryption-(JWE))
 - [Key Wrapping](https://github.com/a-novel-kit/jwt/wiki/Key-Wrapping-(JWE))
 - [Key Encryption](https://github.com/a-novel-kit/jwt/wiki/Key-Encryption-(JWE))
+- [Key Derivation](https://github.com/a-novel-kit/jwt/wiki/Key-Derivation)
