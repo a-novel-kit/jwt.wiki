@@ -86,13 +86,16 @@ import (
 func main() {
 	producer := jwt.NewProducer(jwt.ProducerConfig{
 		Header: jwt.NewBasicHeaderProducer(jwt.BasicHeaderProducerConfig{
-			// As optional fields, Typ and CTY are left empty by default, to reduce the size of the token.
-			// You can add them manually, if you have any reason to include them.
+			// As optional fields, Typ and CTY are left empty by default,
+			// to reduce the size of the token.
+			// You can add them manually, if you have any reason to 
+			// include them.
 			Typ: jwa.TypJOSE,
 			Cty: jwa.CtyJWT,
-			// If you set the Crit header, you MUST pass a custom header object that includes EVERY SINGLE field
-			// listed inside. This will be checked everytime a token is issued, and throw an error if a field is
-			// missing.
+			// If you set the Crit header, you MUST pass a custom header 
+			// object that includes EVERY SINGLE field
+			// listed inside. This will be checked everytime a token is 
+			// issued, and throw an error if a field is missing.
 			Crit: []string{"qux"},
 		}),
 	})
