@@ -57,3 +57,5 @@ It also requires to specify the target of the derived key, since each encryption
 | `jwek.ECDHESA128GCM` | A128GCM       | `NewAESGCMEncryption` with `A128GCM` preset      |
 | `jwek.ECDHESA192GCM` | A192GCM       | `NewAESGCMEncryption` with `A192GCM` preset      |
 | `jwek.ECDHESA256GCM` | A256GCM       | `NewAESGCMEncryption` with `A256GCM` preset      |
+
+If a ECDH Key Derivation is set with an incompatible Encryption plugin, generating a token will throw `jwt.ErrConflictingHeader`.
