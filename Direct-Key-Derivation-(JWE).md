@@ -50,7 +50,7 @@ A ECDH Key Agreement requires 4 parameters:
 It also requires to specify the target of the derived key, since each encryption plugin has specific requirements about the length of the CEK.
 
 | Preset               | Target "enc"  | Related encryption plugin / preset               |
-| :------------------: | :-----------: | :----------------------------------------------: |
+| :------------------- | :------------ | :----------------------------------------------- |
 | `jwek.ECDHESA128CBC` | A128CBC-HS256 | `NewAESCBCEncryption` with `A128CBCHS256` preset |
 | `jwek.ECDHESA192CBC` | A192CBC-HS384 | `NewAESCBCEncryption` with `A192CBCHS384` preset |
 | `jwek.ECDHESA256CBC` | A256CBC-HS512 | `NewAESCBCEncryption` with `A256CBCHS512` preset |
