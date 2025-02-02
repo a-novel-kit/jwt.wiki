@@ -1,7 +1,7 @@
 # Sign token using HMAC with SHA-2 functions
 
 [JWT Doc](https://datatracker.ietf.org/doc/html/rfc7518#section-3.2) \
-[Algorithm explanation](https://datatracker.ietf.org/doc/html/rfc2104)
+[Algorithm specification](https://datatracker.ietf.org/doc/html/rfc2104)
 
 >  Hash-based Message Authentication Codes (HMACs) enable one to use a
    secret plus a cryptographic hash function to generate a MAC.  This
