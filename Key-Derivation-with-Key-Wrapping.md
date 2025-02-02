@@ -119,3 +119,108 @@ func main() {
 	}
 }
 ```
+
+# PBES2 Key Derivation
+
+[JWT Doc](https://datatracker.ietf.org/doc/html/rfc7518#section-4.8)
+
+PBES2 implements a key-derivation method based on a password, rather than a private/public key pair.
+
+## PBES2 A128KW (using SHA 256)
+
+```go
+package main
+
+import (
+	"github.com/a-novel-kit/jwt/jwe"
+	"github.com/a-novel-kit/jwt/jwe/jwek"
+	"github.com/a-novel-kit/jwt/jwk/generators"
+)
+
+func main() {
+	cek, _ := generators.NewOct(jwe.A128GCM.KeyLen)
+
+	// Password only known to the recipient.
+	var password string
+
+	pbes2A128KWManager := jwek.NewPBES2KeyAgrKW(
+		&jwek.PBES2KeyAgrKWConfig{
+			Iterations: 4096,
+			SaltSize:   32,
+			Secret:     password,
+			CEK:        cek,
+		},
+		jwek.PBES2A128KW,
+	)
+
+	encryptionConfig := &jwe.AESGCMEncryptionConfig{
+		CEKManager: pbes2A128KWManager,
+	}
+}
+```
+
+## PBES2 A192KW (using SHA 384)
+
+```go
+package main
+
+import (
+	"github.com/a-novel-kit/jwt/jwe"
+	"github.com/a-novel-kit/jwt/jwe/jwek"
+	"github.com/a-novel-kit/jwt/jwk/generators"
+)
+
+func main() {
+	cek, _ := generators.NewOct(jwe.A128GCM.KeyLen)
+
+	// Password only known to the recipient.
+	var password string
+
+	pbes2A192KWManager := jwek.NewPBES2KeyAgrKW(
+		&jwek.PBES2KeyAgrKWConfig{
+			Iterations: 4096,
+			SaltSize:   32,
+			Secret:     password,
+			CEK:        cek,
+		},
+		jwek.PBES2A192KW,
+	)
+
+	encryptionConfig := &jwe.AESGCMEncryptionConfig{
+		CEKManager: pbes2A192KWManager,
+	}
+}
+```
+
+## PBES2 A256KW (using SHA 512)
+
+```go
+package main
+
+import (
+	"github.com/a-novel-kit/jwt/jwe"
+	"github.com/a-novel-kit/jwt/jwe/jwek"
+	"github.com/a-novel-kit/jwt/jwk/generators"
+)
+
+func main() {
+	cek, _ := generators.NewOct(jwe.A128GCM.KeyLen)
+
+	// Password only known to the recipient.
+	var password string
+
+	pbes2A256KWManager := jwek.NewPBES2KeyAgrKW(
+		&jwek.PBES2KeyAgrKWConfig{
+			Iterations: 4096,
+			SaltSize:   32,
+			Secret:     password,
+			CEK:        cek,
+		},
+		jwek.PBES2A256KW,
+	)
+
+	encryptionConfig := &jwe.AESGCMEncryptionConfig{
+		CEKManager: pbes2A256KWManager,
+	}
+}
+```
