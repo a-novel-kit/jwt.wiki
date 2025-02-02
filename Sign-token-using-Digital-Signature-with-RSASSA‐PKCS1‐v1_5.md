@@ -25,8 +25,8 @@ import (
 )
 
 func main() {
-	// The signature size (in bytes, before re-encoding as text) is the key size (in bit), divided by 8 and rounded up
-	// to the next integer.
+	// The signature size (in bytes, before re-encoding as text) is the key size (in bit),
+	// divided by 8 and rounded up to the next integer.
 	//
 	// ⌈2048/8⌉=256 bytes.
 	//
@@ -62,8 +62,8 @@ import (
 )
 
 func main() {
-	// The signature size (in bytes, before re-encoding as text) is the key size (in bit), divided by 8 and rounded up
-	// to the next integer.
+	// The signature size (in bytes, before re-encoding as text) is the key size (in bit),
+	// divided by 8 and rounded up to the next integer.
 	//
 	// ⌈3072/8⌉=384 bytes.
 	//
@@ -99,8 +99,8 @@ import (
 )
 
 func main() {
-	// The signature size (in bytes, before re-encoding as text) is the key size (in bit), divided by 8 and rounded up
-	// to the next integer.
+	// The signature size (in bytes, before re-encoding as text) is the key size (in bit),
+	// divided by 8 and rounded up to the next integer.
 	//
 	// ⌈4096/8⌉=512 bytes.
 	//
