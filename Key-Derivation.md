@@ -13,3 +13,9 @@ recipientCEK := Derive(RecipientPrivateKey, ProducerPublicKey)
 ```
 
 If the proper keys are used, `producerCEK` and `recipientCEK` will be equal.
+
+<hr />
+
+Key Derivation comes in 2 flavors:
+
+- [Key Derivation with Direct Encryption](https://github.com/a-novel-kit/jwt/wiki/Direct-Key-Derivation-(JWE))
