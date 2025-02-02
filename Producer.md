@@ -58,10 +58,6 @@ func main() {
 			},
 			// Automatically set expiration field on the token.
 			TTL: time.Hour,
-			// Optional ID provider.
-			IDGen: func() (string, error) {
-				return uuid.NewString(), nil
-			},
 		},
 	})
 	claims := map[string]any{"foo": "bar"}
@@ -70,3 +66,5 @@ func main() {
 	fmt.Println(token.String())
 }
 ```
+
+Passing the `ClaimsProducerConfig` will also automatically take care of fields that do not require particular configuration. `nbf`, `iat` and `jti` are automatically set, so you don't need to think about it. If you require more control, its best to not use the default configuration and set those yourself. 
