@@ -78,3 +78,85 @@ func main() {
 	}
 }
 ```
+
+# AES-GCM Key Wrapping
+
+[JWT Doc](https://datatracker.ietf.org/doc/html/rfc7518#section-4.7)
+
+## A128GCMKW
+
+```go
+package main
+
+import (
+	"github.com/a-novel-kit/jwt/jwe"
+	"github.com/a-novel-kit/jwt/jwe/jwek"
+	"github.com/a-novel-kit/jwt/jwk/generators"
+)
+
+func main() {
+	cek, _ := generators.NewOct(jwe.A128GCM.KeyLen)
+
+	a128GCMKek, _ := generators.NewOct(jwek.A128GCMKW.KeyLen)
+	a128GCMKWManager := jwek.NewAESGCMKW(
+		&jwek.AESGCMKeyWrapConfig{CEK: cek, WrapKey: a128GCMKek},
+		jwek.A128GCMKW,
+	)
+
+	encryptionConfig := &jwe.AESGCMEncryptionConfig{
+		CEKManager: a128GCMKWManager,
+	}
+}
+```
+
+## A192GCMKW
+
+```go
+package main
+
+import (
+	"github.com/a-novel-kit/jwt/jwe"
+	"github.com/a-novel-kit/jwt/jwe/jwek"
+	"github.com/a-novel-kit/jwt/jwk/generators"
+)
+
+func main() {
+	cek, _ := generators.NewOct(jwe.A128GCM.KeyLen)
+
+	a192GCMKek, _ := generators.NewOct(jwek.A192GCMKW.KeyLen)
+	a192GCMKWManager := jwek.NewAESGCMKW(
+		&jwek.AESGCMKeyWrapConfig{CEK: cek, WrapKey: a192GCMKek},
+		jwek.A192GCMKW,
+	)
+
+	encryptionConfig := &jwe.AESGCMEncryptionConfig{
+		CEKManager: a192GCMKWManager,
+	}
+}
+```
+
+## A256GCMKW
+
+```go
+package main
+
+import (
+	"github.com/a-novel-kit/jwt/jwe"
+	"github.com/a-novel-kit/jwt/jwe/jwek"
+	"github.com/a-novel-kit/jwt/jwk/generators"
+)
+
+func main() {
+	cek, _ := generators.NewOct(jwe.A128GCM.KeyLen)
+
+	a256GCMKek, _ := generators.NewOct(jwek.A256GCMKW.KeyLen)
+	a256GCMKWManager := jwek.NewAESGCMKW(
+		&jwek.AESGCMKeyWrapConfig{CEK: cek, WrapKey: a256GCMKek},
+		jwek.A256GCMKW,
+	)
+
+	encryptionConfig := &jwe.AESGCMEncryptionConfig{
+		CEKManager: a256GCMKWManager,
+	}
+}
+```
