@@ -1,6 +1,6 @@
 [Home](https://github.com/a-novel-kit/jwt/wiki)
 
-If you want to issue your own tokens
+Issue your own tokens
 
 [Producer](https://github.com/a-novel-kit/jwt/wiki/Producer)
 - [Sign tokens (JWS)](https://github.com/a-novel-kit/jwt/wiki/Sign-tokens-(JWS))
@@ -12,3 +12,7 @@ If you want to issue your own tokens
     - [Key Derivation](https://github.com/a-novel-kit/jwt/wiki/Key-Derivation)
   - [Content Encryption](https://github.com/a-novel-kit/jwt/wiki/Content-Encryption-(JWE))
 - [Other Producer Plugins](https://github.com/a-novel-kit/jwt/wiki/Other-Producer-Plugins)
+
+Manage your keys
+
+[JSON Web Keys](https://github.com/a-novel-kit/jwt/wiki/JSON-Web-Keys)
