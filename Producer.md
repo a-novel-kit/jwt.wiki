@@ -67,4 +67,40 @@ func main() {
 }
 ```
 
-Passing the `ClaimsProducerConfig` will also automatically take care of fields that do not require particular configuration. `nbf`, `iat` and `jti` are automatically set, so you don't need to think about it. If you require more control, its best to not use the default configuration and set those yourself. 
+Passing the `ClaimsProducerConfig` will also automatically take care of fields that do not require particular configuration. `nbf`, `iat` and `jti` are automatically set, so you don't need to think about it. If you require more control, its best to not use the default configuration and set those yourself.
+
+# Headers configuration
+
+Headers offer limited customization compared to claim: as most plugins heavily rely on them, its best to keep them as sanitized as possible. Similar to claims, a customization object is made available:
+
+```go
+package main
+
+import (
+	"context"
+	"fmt"
+	"github.com/a-novel-kit/jwt"
+	"github.com/a-novel-kit/jwt/jwa"
+)
+
+func main() {
+	producer := jwt.NewProducer(jwt.ProducerConfig{
+		Header: jwt.NewBasicHeaderProducer(jwt.BasicHeaderProducerConfig{
+			// As optional fields, Typ and CTY are left empty by default, to reduce the size of the token.
+			// You can add them manually, if you have any reason to include them.
+			Typ: jwa.TypJOSE,
+			Cty: jwa.CtyJWT,
+			// If you set the Crit header, you MUST pass a custom header object that includes EVERY SINGLE field
+			// listed inside. This will be checked everytime a token is issued, and throw an error if a field is
+			// missing.
+			Crit: []string{"qux"},
+		}),
+	})
+	claims := map[string]any{"foo": "bar"}
+	// Custom header fields can also be passed as a third argument.
+	header := map[string]any{"qux": "hello world"}
+	token, _ := producer.Issue(context.Background(), claims, header)
+
+	fmt.Println(token.String())
+}
+``` 
