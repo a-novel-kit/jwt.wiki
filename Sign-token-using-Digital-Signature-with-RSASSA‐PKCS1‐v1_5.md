@@ -28,7 +28,7 @@ func main() {
 	rs384Signer := jws.NewRSASigner(rsaPrivateKey, jws.RS384)
 	rs512Signer := jws.NewRSASigner(rsaPrivateKey, jws.RS512)
 
-	plugins := []jwt.ProducerPlugin{rs256Signer }
+	plugins := []jwt.ProducerPlugin{rs256Signer}
 	producer := jwt.NewProducer(jwt.ProducerConfig{Plugins: plugins})
 
 	// Process is exactly the same.
