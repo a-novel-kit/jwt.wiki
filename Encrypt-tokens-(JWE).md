@@ -17,7 +17,7 @@ like Alice, can decrypt it.*
 Token Encryption is a 2-step process, between the producer and the recipient:
 
 - [**Key sharing**](https://github.com/a-novel-kit/jwt/wiki/Key-Sharing-(JWE)): both party agree on a way to share a Content-Encryption Key (CEK). This method is described in the "alg" header of the JWT.
-- **Encryption**: both party agree on an algorithm used to encrypt the claims of the token. This algorithm takes the CEK as an input, and can either produce or decode claims. This algorithm is described in the "enc" header of the JWT.
+- [**Encryption**](- [Content Encryption](https://github.com/a-novel-kit/jwt/wiki/Content-Encryption-(JWE))): both party agree on an algorithm used to encrypt the claims of the token. This algorithm takes the CEK as an input, and can either produce or decode claims. This algorithm is described in the "enc" header of the JWT.
 
 ```go
 package main
