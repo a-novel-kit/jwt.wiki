@@ -15,7 +15,6 @@ package main
 
 import (
 	"context"
-	"fmt"
 	"github.com/a-novel-kit/jwt"
 	"github.com/a-novel-kit/jwt/jwk/generators"
 	"github.com/a-novel-kit/jwt/jws"
@@ -29,13 +28,6 @@ func main() {
 
 	plugins := []jwt.ProducerPlugin{hs256Signer}
 	producer := jwt.NewProducer(jwt.ProducerConfig{Plugins: plugins})
-
-	// Process is exactly the same.
-	claims := map[string]any{"foo": "bar"}
-	token, _ := producer.Issue(context.Background(), claims, nil)
-
-	// [HEADER].[CLAIMS].[SIGNATURE]
-	fmt.Println(token.String())
 }
 ```
 
@@ -46,7 +38,6 @@ package main
 
 import (
 	"context"
-	"fmt"
 	"github.com/a-novel-kit/jwt"
 	"github.com/a-novel-kit/jwt/jwk/generators"
 	"github.com/a-novel-kit/jwt/jws"
@@ -60,13 +51,6 @@ func main() {
 
 	plugins := []jwt.ProducerPlugin{hs384Signer}
 	producer := jwt.NewProducer(jwt.ProducerConfig{Plugins: plugins})
-
-	// Process is exactly the same.
-	claims := map[string]any{"foo": "bar"}
-	token, _ := producer.Issue(context.Background(), claims, nil)
-
-	// [HEADER].[CLAIMS].[SIGNATURE]
-	fmt.Println(token.String())
 }
 ```
 
@@ -77,7 +61,6 @@ package main
 
 import (
 	"context"
-	"fmt"
 	"github.com/a-novel-kit/jwt"
 	"github.com/a-novel-kit/jwt/jwk/generators"
 	"github.com/a-novel-kit/jwt/jws"
@@ -91,12 +74,5 @@ func main() {
 
 	plugins := []jwt.ProducerPlugin{hs512Signer}
 	producer := jwt.NewProducer(jwt.ProducerConfig{Plugins: plugins})
-
-	// Process is exactly the same.
-	claims := map[string]any{"foo": "bar"}
-	token, _ := producer.Issue(context.Background(), claims, nil)
-
-	// [HEADER].[CLAIMS].[SIGNATURE]
-	fmt.Println(token.String())
 }
 ```
