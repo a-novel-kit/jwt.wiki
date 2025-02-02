@@ -1,5 +1,3 @@
-# Sign token using Digital Signature with ECDSA
-
 [JWT Doc](https://datatracker.ietf.org/doc/html/rfc7518#section-3.4) \
 [Algorithm specification](http://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.186-4.pdf)
 
