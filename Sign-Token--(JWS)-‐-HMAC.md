@@ -14,7 +14,6 @@
 package main
 
 import (
-	"context"
 	"github.com/a-novel-kit/jwt"
 	"github.com/a-novel-kit/jwt/jwk/generators"
 	"github.com/a-novel-kit/jwt/jws"
@@ -37,7 +36,6 @@ func main() {
 package main
 
 import (
-	"context"
 	"github.com/a-novel-kit/jwt"
 	"github.com/a-novel-kit/jwt/jwk/generators"
 	"github.com/a-novel-kit/jwt/jws"
@@ -60,7 +58,6 @@ func main() {
 package main
 
 import (
-	"context"
 	"github.com/a-novel-kit/jwt"
 	"github.com/a-novel-kit/jwt/jwk/generators"
 	"github.com/a-novel-kit/jwt/jws"
