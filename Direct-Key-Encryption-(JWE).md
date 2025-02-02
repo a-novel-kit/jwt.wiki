@@ -20,7 +20,6 @@ func main() {
 	// In the case of Direct Key Encryption, the CEK is shared ahead of the JWT operation. 
 	// The [ENCRYPTED_KEY] part is empty.
 	// [HEADER]..[INITILIZATION_VECTOR].[CIPHER_TEXT].[AUTHENTICATION_TAG]
-	// https://datatracker.ietf.org/doc/html/rfc7518#section-4.5
 	encryptionConfig := &jwe.AESGCMEncryptionConfig{
 		CEKManager: cekManager,
 	}
