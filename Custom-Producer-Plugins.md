@@ -26,3 +26,17 @@ JWT defines 2 representations: a plain JSON format (not supported currently in t
 ```
 [HEADER].[PAYLOAD]
 ```
+
+However, most tokens implement extra steps, and information about those steps are transmitted as whole new token members. Take both the JWS and JWE tokens:
+
+*JWS*
+```
+[HEADER].[PAYLOAD].[SIGNATURE]
+```
+
+*JWE*
+```
+[HEADER].[ENCYRPTED_KEY].[INITIALIZATION_VECTOR].[CIPHERTEXT].[AUTHENTICATION_TAG]
+```
+
+Those representations differ vastly, as the JWT specification lets every algorithm decide how they put together the token at the end. The only standard part is the header, always coming first.
