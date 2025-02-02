@@ -11,3 +11,4 @@ If you want to issue your own tokens
     - [Key Encryption](https://github.com/a-novel-kit/jwt/wiki/Key-Encryption-(JWE))
     - [Key Derivation](https://github.com/a-novel-kit/jwt/wiki/Key-Derivation)
   - [Content Encryption](https://github.com/a-novel-kit/jwt/wiki/Content-Encryption-(JWE))
+- [Other Producer Plugins](https://github.com/a-novel-kit/jwt/wiki/Other-Producer-Plugins)
