@@ -1,7 +1,7 @@
 # Sign token using Digital Signature with RSASSA-PKCS1-v1_5
 
 [JWT Doc](https://datatracker.ietf.org/doc/html/rfc7518#section-3.3) \
-[Algorithm explanation](https://datatracker.ietf.org/doc/html/rfc3447)
+[Algorithm specification](https://datatracker.ietf.org/doc/html/rfc3447)
 
 >  The RSASSA-PKCS1-v1_5 SHA-256 digital signature for a JWS is
    validated as follows: submit the JWS Signing Input, the JWS
