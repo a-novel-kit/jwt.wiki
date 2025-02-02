@@ -1,0 +1,1 @@
+Additionally to JWS and JWE algorithms, the JWT package provides smaller algorithms to further customize your tokens.
