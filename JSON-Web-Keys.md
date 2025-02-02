@@ -1,0 +1,4 @@
+[JWT Doc](https://datatracker.ietf.org/doc/html/rfc7517)
+
+Handling secret keys is the most important security aspect for managing JSON Web Tokens. Secret keys must be saved in secure places, while public keys can be exposed to recipients. Sharing symmetric keys MUST be handled with care.
+
