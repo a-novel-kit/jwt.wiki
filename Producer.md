@@ -100,7 +100,7 @@ func main() {
 		}),
 	})
 	claims := map[string]any{"foo": "bar"}
-	// Custom header fields can also be passed as a third argument.
+	// Crit requires a custom header to be provided.
 	header := map[string]any{"qux": "hello world"}
 	token, _ := producer.Issue(context.Background(), claims, header)
 
