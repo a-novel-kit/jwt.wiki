@@ -28,5 +28,5 @@ As everything, those choices came with tradeoffs:
 
 <hr />
 
-There are 2 ways to interact with JSON Web Tokens: you are either a **Producer** or a **Recipient** of the data being
+There are 2 ways to interact with JSON Web Tokens: you are either a [**Producer**](https://github.com/a-novel-kit/jwt/wiki/Producer) or a **Recipient** of the data being
 transmitted. This library provides tools for both use-cases.
