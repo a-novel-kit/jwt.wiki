@@ -15,10 +15,8 @@
 package main
 
 import (
-	"context"
 	"crypto/rand"
 	"crypto/rsa"
-	"fmt"
 	"github.com/a-novel-kit/jwt"
 	"github.com/a-novel-kit/jwt/jwk/generators"
 	"github.com/a-novel-kit/jwt/jws"
@@ -36,13 +34,6 @@ func main() {
 
 	plugins := []jwt.ProducerPlugin{rs256Signer}
 	producer := jwt.NewProducer(jwt.ProducerConfig{Plugins: plugins})
-
-	// Process is exactly the same.
-	claims := map[string]any{"foo": "bar"}
-	token, _ := producer.Issue(context.Background(), claims, nil)
-
-	// [HEADER].[CLAIMS].[SIGNATURE]
-	fmt.Println(token.String())
 }
 ```
 
@@ -52,10 +43,8 @@ func main() {
 package main
 
 import (
-	"context"
 	"crypto/rand"
 	"crypto/rsa"
-	"fmt"
 	"github.com/a-novel-kit/jwt"
 	"github.com/a-novel-kit/jwt/jwk/generators"
 	"github.com/a-novel-kit/jwt/jws"
@@ -73,13 +62,6 @@ func main() {
 
 	plugins := []jwt.ProducerPlugin{rs384Signer}
 	producer := jwt.NewProducer(jwt.ProducerConfig{Plugins: plugins})
-
-	// Process is exactly the same.
-	claims := map[string]any{"foo": "bar"}
-	token, _ := producer.Issue(context.Background(), claims, nil)
-
-	// [HEADER].[CLAIMS].[SIGNATURE]
-	fmt.Println(token.String())
 }
 ```
 
@@ -89,10 +71,8 @@ func main() {
 package main
 
 import (
-	"context"
 	"crypto/rand"
 	"crypto/rsa"
-	"fmt"
 	"github.com/a-novel-kit/jwt"
 	"github.com/a-novel-kit/jwt/jwk/generators"
 	"github.com/a-novel-kit/jwt/jws"
@@ -110,12 +90,5 @@ func main() {
 
 	plugins := []jwt.ProducerPlugin{rs512Signer}
 	producer := jwt.NewProducer(jwt.ProducerConfig{Plugins: plugins})
-
-	// Process is exactly the same.
-	claims := map[string]any{"foo": "bar"}
-	token, _ := producer.Issue(context.Background(), claims, nil)
-
-	// [HEADER].[CLAIMS].[SIGNATURE]
-	fmt.Println(token.String())
 }
 ```
