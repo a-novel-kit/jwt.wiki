@@ -1,5 +1,3 @@
-# Sign token using HMAC with SHA-2 functions
-
 [JWT Doc](https://datatracker.ietf.org/doc/html/rfc7518#section-3.2) \
 [Algorithm specification](https://datatracker.ietf.org/doc/html/rfc2104)
 
