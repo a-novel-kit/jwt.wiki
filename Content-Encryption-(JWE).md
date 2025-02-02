@@ -24,7 +24,10 @@ func main() {
 	// Key Derivation with Direct Encryption mode (CEK is directly
 	// computed in this case).
 
-	a128GCMEncrypter := jwe.NewAESGCMEncryption(&jwe.AESGCMEncryptionConfig{CEKManager: cekManager}, jwe.A128GCM)
+	a128GCMEncrypter := jwe.NewAESGCMEncryption(
+		&jwe.AESGCMEncryptionConfig{CEKManager: cekManager}, 
+		jwe.A128GCM,
+	)
 }
 ```
 
