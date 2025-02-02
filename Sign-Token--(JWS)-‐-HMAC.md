@@ -12,19 +12,12 @@
 package main
 
 import (
-	"crypto/ecdsa"
-	"crypto/ed25519"
-	"crypto/elliptic"
-	"crypto/rand"
-	"crypto/rsa"
 	"github.com/a-novel-kit/jwt"
 	"github.com/a-novel-kit/jwt/jwk/generators"
 	"github.com/a-novel-kit/jwt/jws"
 )
 
 func main() {
-	// Signature using HMAC with SHA-2.
-	// https://datatracker.ietf.org/doc/html/rfc7518#section-3.2
 	hmacKey, _ := generators.NewOct(256)
 	hs256Signer := jws.NewHMACSigner(hmacKey, jws.HS256)
 	hs384Signer := jws.NewHMACSigner(hmacKey, jws.HS384)
