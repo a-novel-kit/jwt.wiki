@@ -26,7 +26,6 @@ func main() {
 	hs512Signer := jws.NewHMACSigner(hmacKey, jws.HS512)
 
 	plugins := []jwt.ProducerPlugin{hs256Signer}
-
 	producer := jwt.NewProducer(jwt.ProducerConfig{Plugins: plugins})
 
 	// Process is exactly the same.
