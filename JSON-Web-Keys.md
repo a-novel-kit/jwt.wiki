@@ -4,6 +4,7 @@ Handling secret keys is the most important security aspect for managing JSON Web
 
 Available JSON keys are:
 - [AES](https://github.com/a-novel-kit/jwt/wiki/AES-(JWK))
+- [HMAC](https://github.com/a-novel-kit/jwt/wiki/HMAC-(JWK))
 - [ECDH](https://github.com/a-novel-kit/jwt/wiki/ECDH-(JWK))
 - [ECDSA](https://github.com/a-novel-kit/jwt/wiki/ECDSA-(JWK))
 - [ED25519](https://github.com/a-novel-kit/jwt/wiki/ED25519-(JWK))
