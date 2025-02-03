@@ -85,7 +85,7 @@ import (
 
 func main() {
 	producer := jwt.NewProducer(jwt.ProducerConfig{
-		Header: jwt.NewBasicHeaderProducer(jwt.BasicHeaderProducerConfig{
+		Header: jwt.BasicHeaderProducerConfig{
 			// As optional fields, Typ and CTY are left empty by default,
 			// to reduce the size of the token.
 			// You can add them manually, if you have any reason to 
@@ -97,7 +97,7 @@ func main() {
 			// listed inside. This will be checked everytime a token is 
 			// issued, and throw an error if a field is missing.
 			Crit: []string{"qux"},
-		}),
+		},
 	})
 	claims := map[string]any{"foo": "bar"}
 	// Crit requires a custom header to be provided.
