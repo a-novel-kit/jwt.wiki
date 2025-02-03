@@ -52,6 +52,6 @@ func main() {
 	token, _ := producer.Issue(context.Background(), claims, nil)
 
 	// [HEADER].[ENCRYPTED_KEY].[INITILIZATION_VECTOR].[CIPHER_TEXT].[AUTHENTICATION_TAG]
-	fmt.Println(token.String())
+	fmt.Println(token)
 }
 ```
