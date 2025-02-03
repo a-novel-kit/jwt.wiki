@@ -30,7 +30,9 @@ Those operations are exclusive: because they share different token structure and
 
 # Claims customization
 
-By default, a Producer will encode your claims as-is, without processing. This may be useful, but the JWT specification provides a [set of registered claims](http://datatracker.ietf.org/doc/html/rfc7519#section-4.1). You can handle those yourself, however, if you want to avoid mistakes, you may use the optional claims configuration of the producer interface to set them automatically.
+By default, a Producer will encode your claims as-is, without processing. This may be useful, but the JWT specification provides a [set of registered claims](http://datatracker.ietf.org/doc/html/rfc7519#section-4.1).
+
+This package provides a method to generate standard claims, along with an optional custom claims object.
 
 ```go
 package main
@@ -47,20 +49,18 @@ func main() {
 	// When passing a ClaimsProducerConfig object, your custom
 	// claims are automatically wrapped using the registered
 	// IANA claims.
-	producer := jwt.NewProducer(jwt.ProducerConfig{
-		ClaimsConfig: &jwt.ClaimsProducerConfig{
-			// Target config is used to set the issuer, 
-			// audience and subject of the token.
-			TargetConfig: jwt.TargetConfig{
-				Issuer:   "Bob",
-				Audience: "Alice",
-				Subject:  "admin-auth",
-			},
-			// Automatically set expiration field on the token.
-			TTL: time.Hour,
+	producer := jwt.NewProducer(jwt.ProducerConfig{})
+	claims, err := jwt.NewBasicClaims(map[string]any{"foo": "bar"}, jwt.ClaimsProducerConfig{
+		// Target config is used to set the issuer, 
+		// audience and subject of the token.
+		TargetConfig: jwt.TargetConfig{
+			Issuer:   "Bob",
+			Audience: "Alice",
+			Subject:  "admin-auth",
 		},
+		// Automatically set expiration field on the token.
+		TTL: time.Hour,
 	})
-	claims := map[string]any{"foo": "bar"}
 	token, _ := producer.Issue(context.Background(), claims, nil)
 
 	fmt.Println(token.String())
