@@ -53,6 +53,6 @@ func main() {
 	// matches the expected key preset definition.
 	// If the JWK represents a public key, the private key
 	// member will be nil.	
-	ecPrivateKey, ecPublicKey, _ := jwk.ConsumeECDSA(ecKeyJSON)
+	ecPrivateKey, ecPublicKey, _ := jwk.ConsumeECDSA(ecKeyJSON, jwk.ES256)
 }
 ```
