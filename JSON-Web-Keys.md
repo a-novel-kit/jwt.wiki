@@ -2,3 +2,5 @@
 
 Handling secret keys is the most important security aspect for managing JSON Web Tokens. Secret keys must be saved in secure places, while public keys can be exposed to recipients. Sharing symmetric keys MUST be handled with care.
 
+Available JSON keys are:
+- [AES](https://github.com/a-novel-kit/jwt/wiki/AES-(JWK))
