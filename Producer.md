@@ -17,7 +17,7 @@ func main() {
 	token, _ := producer.Issue(context.Background(), claims, nil)
 
 	// eyJhbGciOiJub25lIn0.eyJmb28iOiJiYXIifQ
-	fmt.Println(token.String())
+	fmt.Println(token)
 }
 ```
 
@@ -63,7 +63,7 @@ func main() {
 	})
 	token, _ := producer.Issue(context.Background(), claims, nil)
 
-	fmt.Println(token.String())
+	fmt.Println(token)
 }
 ```
 
@@ -104,6 +104,6 @@ func main() {
 	header := map[string]any{"qux": "hello world"}
 	token, _ := producer.Issue(context.Background(), claims, header)
 
-	fmt.Println(token.String())
+	fmt.Println(token)
 }
 ``` 
