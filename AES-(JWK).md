@@ -61,6 +61,8 @@ func main() {
 	var aesKeyJSON jwa.JWK
 	_ = json.Unmarshal(rawKey, &aesKeyJSON)
 
+	// The consumer will make sure the JSON key description
+	// matches the expected key preset definition.
 	aesKey, _ := jwk.ConsumeAES(aesKeyJSON, jwk.A128CBC)
 }
 ```
