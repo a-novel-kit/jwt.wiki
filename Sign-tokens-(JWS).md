@@ -52,7 +52,7 @@ func main() {
 	token, _ := producer.Issue(context.Background(), claims, nil)
 
 	// [HEADER].[CLAIMS].[SIGNATURE]
-	fmt.Println(token.String())
+	fmt.Println(token)
 }
 ```
 
