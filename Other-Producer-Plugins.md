@@ -30,6 +30,6 @@ func main() {
 	token, _ := producer.Issue(context.Background(), claims, nil)
 
 	// eyJhbGciOiJub25lIn0.eyJmb28iOiJiYXIifQ
-	fmt.Println(token.String())
+	fmt.Println(token)
 }
 ```
