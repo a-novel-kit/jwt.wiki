@@ -99,7 +99,7 @@ func main() {
 
 	a128GCMKek, _ := generators.NewOct(jwek.A128GCMKW.KeyLen)
 	a128GCMKWManager := jwek.NewAESGCMKW(
-		&jwek.AESGCMKeyWrapConfig{CEK: cek, WrapKey: a128GCMKek},
+		&jwek.AESGCMKWConfig{CEK: cek, WrapKey: a128GCMKek},
 		jwek.A128GCMKW,
 	)
 
@@ -125,7 +125,7 @@ func main() {
 
 	a192GCMKek, _ := generators.NewOct(jwek.A192GCMKW.KeyLen)
 	a192GCMKWManager := jwek.NewAESGCMKW(
-		&jwek.AESGCMKeyWrapConfig{CEK: cek, WrapKey: a192GCMKek},
+		&jwek.AESGCMKWConfig{CEK: cek, WrapKey: a192GCMKek},
 		jwek.A192GCMKW,
 	)
 
@@ -151,7 +151,7 @@ func main() {
 
 	a256GCMKek, _ := generators.NewOct(jwek.A256GCMKW.KeyLen)
 	a256GCMKWManager := jwek.NewAESGCMKW(
-		&jwek.AESGCMKeyWrapConfig{CEK: cek, WrapKey: a256GCMKek},
+		&jwek.AESGCMKWConfig{CEK: cek, WrapKey: a256GCMKek},
 		jwek.A256GCMKW,
 	)
 
