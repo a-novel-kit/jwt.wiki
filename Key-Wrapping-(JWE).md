@@ -25,7 +25,7 @@ func main() {
 	cek, _ := generators.NewOct(jwe.A128GCM.KeyLen)
 
 	a128KEK, _ := generators.NewOct(jwek.A128KW.KeyLen)
-	a128KWManager := jwek.NewAESKW(&jwek.AESKeyWrapSecret{CEK: cek, WrapKey: a128KEK}, jwek.A128KW)
+	a128KWManager := jwek.NewAESKW(&jwek.AESKWConfig{CEK: cek, WrapKey: a128KEK}, jwek.A128KW)
 
 	encryptionConfig := &jwe.AESGCMEncryptionConfig{
 		CEKManager: a128KWManager,
@@ -48,7 +48,7 @@ func main() {
 	cek, _ := generators.NewOct(jwe.A128GCM.KeyLen)
 
 	a192KEK, _ := generators.NewOct(jwek.A192KW.KeyLen)
-	a192KWManager := jwek.NewAESKW(&jwek.AESKeyWrapSecret{CEK: cek, WrapKey: a192KEK}, jwek.A192KW)
+	a192KWManager := jwek.NewAESKW(&jwek.AESKWConfig{CEK: cek, WrapKey: a192KEK}, jwek.A192KW)
 
 	encryptionConfig := &jwe.AESGCMEncryptionConfig{
 		CEKManager: a192KWManager,
@@ -71,7 +71,7 @@ func main() {
 	cek, _ := generators.NewOct(jwe.A128GCM.KeyLen)
 
 	a256KEK, _ := generators.NewOct(jwek.A256KW.KeyLen)
-	a256KWManager := jwek.NewAESKW(&jwek.AESKeyWrapSecret{CEK: cek, WrapKey: a256KEK}, jwek.A256KW)
+	a256KWManager := jwek.NewAESKW(&jwek.AESKWConfig{CEK: cek, WrapKey: a256KEK}, jwek.A256KW)
 
 	encryptionConfig := &jwe.AESGCMEncryptionConfig{
 		CEKManager: a256KWManager,
